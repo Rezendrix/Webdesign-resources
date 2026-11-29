@@ -216,6 +216,7 @@ https://www.youtube.com/watch?v=mZ27vUoOEB0- Backend Explained
 - https://learn-arduino-red.vercel.app/pt/ - Aprenda arduíno online. Interativo 3D.
 - https://simulator.electude.com/simulator - Aprenda a consertar carros online. Interativo 2d
 - https://origami.me/ - Aprenda origami online.
+- https://how-its-wired.vercel.app/pt - Aprenda elétrica online. Interativo 3d.
 <br>
 
 - https://www.kiddoworksheets.com/addition/ - Folhas de atividades para crianças prontas para impressão. Vários assuntos.
