@@ -55,6 +55,10 @@
 <br>
 
 - https://haveibeenpwned.com/ - Verifique se seu email saiu em algum vazamento de dados.
+<br>
+
+- https://hackersdobem.org.br/ - Curso 100% Gratuito com certificado do SENAI e RNP
+- https://www.rnp.br/programas-e-projetos/hackers-do-bem/
 
 
 # Linux
