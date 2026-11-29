@@ -181,6 +181,7 @@ https://www.youtube.com/watch?v=mZ27vUoOEB0- Backend Explained
 - https://fingerprint.to/ - Encontra dados expostos na internet com email.
 - https://www.sherlocksearch.com/ - Busca fotos em várias redes sociais.
 - https://start.me/p/L1rEYQ/osint4all - Lista com diversos serviços OSINT
+- https://github.com/osintbrazuca/osint-brazuca - Lista recursos OSINT do Brasil
 <br>
 
 - https://breachdirectory.org/ - Verifica se há vazamentos de senha para emails.
