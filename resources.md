@@ -220,6 +220,7 @@ https://www.youtube.com/watch?v=mZ27vUoOEB0- Backend Explained
 - https://simulator.electude.com/simulator - Aprenda a consertar carros online. Interativo 2d
 - https://origami.me/ - Aprenda origami online.
 - https://how-its-wired.vercel.app/pt - Aprenda elétrica online. Interativo 3d.
+- https://pt.sysdesks.com/training-modules/ - Aulas sobre hardware e Tickets de suporte de TI.
 <br>
 
 - https://www.kiddoworksheets.com/addition/ - Folhas de atividades para crianças prontas para impressão. Vários assuntos.
