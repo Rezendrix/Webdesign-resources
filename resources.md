@@ -111,6 +111,9 @@
 - https://ohmygit.org/ - Oh My Git! visualizes the internal structures of Git repositories in realtime. The player can immediately see the results of their actions:
 
 
+# SQL
+- https://well-structured-queries.vercel.app/app-db/1 - Ensina queries SQL
+
 ### SQL Games Beginner
 https://sqlint.com/ - Solve interview-style SQL problems, explore real-world case studies, play story-driven puzzles, and track progress — all in one clean workspace.
 Complete beginner? Start with SQL Island or SQL Police Department for guided progression.
