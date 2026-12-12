@@ -219,6 +219,7 @@ https://www.youtube.com/watch?v=mZ27vUoOEB0- Backend Explained
 - https://learn-arduino-red.vercel.app/pt/ - Aprenda arduíno online. Interativo 3D.
 - https://simulator.electude.com/simulator - Aprenda a consertar carros online. Interativo 2d
 - https://origami.me/ - Aprenda origami online.
+- https://atlas.taim.best/ - Atlas do corpo humano inteiro gratuito.
 - https://how-its-wired.vercel.app/pt - Aprenda elétrica online. Interativo 3d.
 - https://pt.sysdesks.com/training-modules/ - Aulas sobre hardware e Tickets de suporte de TI.
 <br>
