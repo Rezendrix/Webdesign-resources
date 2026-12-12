@@ -243,6 +243,8 @@ https://www.youtube.com/watch?v=mZ27vUoOEB0- Backend Explained
 
 ## Música
 - https://www.hooktheory.com/theorytab - Tablaturas que mostram a teoria por tŕas. Interativo.
+- https://muted.io/ - Teoria musical gratuito
+- https://www.descomplicandoamusica.com/ - Teoria musical gratuito.
 - https://songsterr.com - Tablatura para músicas online. Interativo.
 - https://www.splitmysong.com/pt-BR - Separa faixas de áudio de uma música online.
 
