@@ -45,6 +45,7 @@
 
 ## Hacking
 - https://pwn.college/ - Curso gratuito de hacker
+- https://coddy.tech/pt - Exercícios de Cybersegurança e programação
 - https://hacktricks.wiki/ - Coleção de técnicas de teste de penetração e pesquisa de segurança.
 - https://gtfobins.org/ - Como binários legítimos do linux podem ser explorados em configurações inseguras.
 - https://lolbas-project.github.io/ - Aprenda como ferramentas built ins do windows podem ser usadas por adversários.
